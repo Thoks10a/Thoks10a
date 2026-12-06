@@ -42,18 +42,23 @@ e atualmente curso **Tecnologia e Segurança da Informação** (Uninove).
 
 | Projeto | Descrição | Stack |
 |---|---|---|
+| [Azure SOC Lab](https://github.com/Thoks10a/azure-soc-lab) | Detecção de força bruta SSH com Microsoft Sentinel: coleta de logs, consultas KQL, regra analítica e investigação de incidente | Azure, Sentinel, KQL |
+| [AWS SOC Lab](https://github.com/Thoks10a/aws-soc-lab) | O mesmo cenário na AWS: CloudWatch Logs, Logs Insights, metric filter e alarme com alerta via SNS. Detecção em ~1,5 min, custo total de US$ 0,06 | AWS, CloudWatch, SNS |
 | [Email Phishing Analyzer](https://github.com/Thoks10a/email-phishing-analyzer) | Analisa cabeçalhos, links e anexos de e-mails (.eml) para triagem de phishing em SOC | Python |
 
 ### 📊 Estatísticas
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thoks10a&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Linguagens mais usadas" />
   <img height="170" src="https://streak-stats.demolab.com/?user=Thoks10a&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E&stroke=30363D&locale=pt_BR" alt="GitHub Streak" />
 </div>
 
 <div align="center">
 
-![Snake animation](https://raw.githubusercontent.com/Thoks10a/Thoks10a/output/github-contribution-grid-snake.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thoks10a/Thoks10a/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thoks10a/Thoks10a/output/github-snake.svg" />
+  <img alt="Animação da cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/Thoks10a/Thoks10a/output/github-snake.svg" />
+</picture>
 
 </div>
 
